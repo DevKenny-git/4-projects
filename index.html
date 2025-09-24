@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome Checker</title>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Palindrome</a>
+        <a href="quote-gen.html">Quote Generator</a>
+        <a href="stopwatch.html">Stopwatch</a>
+        <a href="todolist.html">Todolist</a>
+    </nav>
+    
+     <br/>
+    <br/>
+    <br/>
+
+    <h1>Plaindrome Checker</h1>
+
+    <input type="text" placeholder="Type something..." id="input">
+    <button onclick="check()">Check</button>
+
+    <script>
+        const input  = document.getElementById('input');
+
+        function reverseString(str) {
+            return str.split('').reverse().join('')
+        }
+
+        function check() {
+            const value = input.value;
+            const reverse = reverseString(value)
+            
+            if (value === reverse)  {
+                alert("P A L I N D R O M E")
+            } else {
+                alert("Not Today")
+            }
+            input.value = '';
+        }
+    </script>
+</body>
+</html>
